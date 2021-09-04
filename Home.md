@@ -5,8 +5,6 @@ Welcome to the CryptoQuail wiki!
 CryptoQuail is a Python cryptography package with more features and quality.
 
 
-[Tutorial](https://github.com/cardinal9999/CryptoQuail/wiki/Tutorial) 
-
-[Download](https://github.com/cardinal9999/CryptoQuail/wiki/Tutorial)
-
-[Help improve CryptoQuail!](https://forms.office.com/r/BRPY82b3Tt)
+[Tutorial](https://github.com/cardinal9999/CryptoQuail/wiki/Tutorial) | 
+[Download](https://github.com/cardinal9999/CryptoQuail/wiki/Tutorial) | 
+[Help improve CryptoQuail!](https://forms.office.com/r/BRPY82b3Tt) 
