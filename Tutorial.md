@@ -82,8 +82,13 @@ var b = decrypt(a, "key");
 // Random alphanumeric password
 var token = alphanumeric(10);
 ```
+## CryptoQuail.sb3
+CryptoQuail.sb3 is a TurboWarp extension that will have most CryptoQuail features. It's unfinished and doesn't work now, but you can help by posting issues and sending feedback.
+
 ## Useful links
 
 > Generate large prime numbers: https://asecuritysite.com/encryption/random3?val=1280
 
 > CryptoQuail.js RSA tool: https://gist.github.com/cardinal9999/db065d4ba3031400e7d7b61251810adb
+
+> CryptoQuail.sb3 on GitHub: https://github.com/cardinal9999/CryptoQuail.sb3
