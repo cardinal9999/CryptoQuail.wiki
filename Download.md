@@ -14,4 +14,4 @@ This is the easiest way. You just have to click 3 times to get CryptoQuail.
 2. Click the ... menu.
 3. Click download!
 
-> ProTip! CryptoQuail has multiple sections. Try keeping the things you need for a project, and remove the rest.
+> ProTip! CryptoQuail has multiple sections. Try keeping the things you need for a project, and remove the rest. The wiki_data directory, and README.md file is pointless.
