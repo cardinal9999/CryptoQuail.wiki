@@ -90,7 +90,7 @@ This seems like a good feature, but it allows anyone who has access to your comp
 This simple style sheet will make sure links don't change color on a HTML file.
 
 ```html
-<link rel="stylesheet" href="https://github.com/cardinal9999/CryptoQuail/blob/main/private-links.css">
+<link rel="stylesheet" href="https://raw.githubusercontent.com/cardinal9999/CryptoQuail/main/private-links.css">
 ```
 ## CryptoQuail.sb3
 CryptoQuail.sb3 is a TurboWarp extension that will have most CryptoQuail features. It's unfinished and doesn't work now, but you can help by posting issues and sending feedback.
