@@ -68,6 +68,7 @@ primes = primegen.generate(range_ = 100, start = 11111)
 score = pwd_check.check_password("a $tr0n9 pa55w0rd eXamp1e")
 
 ```
+***
 
 ## Cryptoquail.js
 ```js
@@ -82,6 +83,9 @@ var b = decrypt(a, "key");
 // Random alphanumeric password
 var token = alphanumeric(10);
 ```
+
+***
+
 ## Private links
 When someone clicks a link in a website, it turns into a followed link. A followed link usually has a different color.
 
@@ -92,6 +96,8 @@ This simple style sheet will make sure links don't change color on a HTML file.
 ```html
 <link rel="stylesheet" href="https://raw.githubusercontent.com/cardinal9999/CryptoQuail/main/private-links.css">
 ```
+***
+
 ## CryptoQuail.sb3
 CryptoQuail.sb3 is a TurboWarp extension that will have most CryptoQuail features. It's unfinished and doesn't work now, but you can help by posting issues and sending feedback.
 
