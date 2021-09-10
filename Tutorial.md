@@ -101,6 +101,13 @@ This simple style sheet will make sure links don't change color on a HTML file.
 ## CryptoQuail.sb3
 CryptoQuail.sb3 is a TurboWarp extension that will have most CryptoQuail features. It's unfinished and doesn't work now, but you can help by posting issues and sending feedback.
 
+***
+## CryptoQuail API
+You can view the number of downloads CryptoQuail has with the command prompt.
+
+```
+curl https://raw.githubusercontent.com/cardinal9999/CryptoQuail/main/wiki_data/api.json
+```
 ## Useful links
 
 > Generate large prime numbers: https://asecuritysite.com/encryption/random3?val=1280
