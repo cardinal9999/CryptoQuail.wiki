@@ -108,6 +108,13 @@ You can view the number of downloads CryptoQuail has with the command prompt.
 ```
 curl https://raw.githubusercontent.com/cardinal9999/CryptoQuail/main/wiki_data/api.json
 ```
+
+## Dogescript
+CryptoQuail is also available in Dogescript. Here is how to add it in your HTML files.
+
+1. Go to https://dogescript.io/live/
+2. Enter the .djs file's code in the text box.
+3. Add the JavaScript to your website.
 ## Useful links
 
 > Generate large prime numbers: https://asecuritysite.com/encryption/random3?val=1280
