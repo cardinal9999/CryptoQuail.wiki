@@ -11,8 +11,7 @@ Phone numbers/Emails: Encryption
 
 Other sensitive information (such as user history): Encryption
 
-## How to store private keys
-In servers, the only way you can store the private key is to read a physical object (such as a piece of paper) that is hidden from everything and is put in a secret area in your house.
-
+## Solving the key distribution problem
+One way to solve the key distribution problem is for the server to encrypt personal information with the client's password.
 ## Using CryptoQuail in your browser
 To use CryptoQuail in your browser, you need to code with [Brython](https://brython.info). 
