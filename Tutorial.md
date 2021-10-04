@@ -72,16 +72,15 @@ score = pwd_check.check_password("a $tr0n9 pa55w0rd eXamp1e")
 
 ## Cryptoquail.js
 ```js
-import encrypt from "encrypt";
-import decrypt from "encrypt";
-import alphanumeric from "random";
+import crypt from "encrypt";
+import password from "random";
 
 // Encrypt a string
-var a = encrypt("string", "key");
-var b = decrypt(a, "key");
+var a = crypt("string", "key");
+var b = crypt(a, "key");
 
-// Random alphanumeric password
-var token = alphanumeric(10);
+// Random password
+var token = password(10);
 ```
 
 ***
@@ -102,12 +101,7 @@ This simple style sheet will make sure links don't change color on a HTML file.
 CryptoQuail.sb3 is a TurboWarp extension that will have most CryptoQuail features. It's unfinished and doesn't work now, but you can help by posting issues and sending feedback.
 
 ***
-## CryptoQuail API
-You can view the number of downloads CryptoQuail has with the command prompt.
 
-```
-curl https://raw.githubusercontent.com/cardinal9999/CryptoQuail/main/wiki_data/api.json
-```
 
 ## Dogescript
 CryptoQuail is also available in Dogescript. Here is how to add it in your HTML files.
