@@ -11,4 +11,4 @@ py
 
 Use `import cryptoquail` to import the module.
 
-> ProTip! CryptoQuail has multiple sections. Try keeping the things you need for a project, and remove the rest. The wiki_data directory, and README.md file is pointless.
+> ProTip! CryptoQuail has multiple sections. Try keeping the things you need for a project, and remove the rest. The README.md file is pointless.
