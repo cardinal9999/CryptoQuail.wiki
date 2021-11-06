@@ -32,7 +32,7 @@ hash.sha256("password") #SHA-256
 hash.ψ_hash("password") #ψ-hash (not really secure)
 hash.shake("password") #shake
 ```
-## Random numbers
+## Randomness
 
 
 ```py
