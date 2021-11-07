@@ -72,20 +72,7 @@ score = pwd_check.check_password("a $tr0n9 pa55w0rd eXamp1e")
 ```
 ***
 
-## Cryptoquail.js
-```js
-import crypt from "encrypt";
-import password from "random";
 
-// Encrypt a string
-var a = crypt("string", "key");
-var b = crypt(a, "key");
-
-// Random password
-var token = password(10);
-```
-
-***
 
 ## Private links
 When someone clicks a link in a website, it turns into a followed link. A followed link usually has a different color.
@@ -105,12 +92,6 @@ CryptoQuail.sb3 is a TurboWarp extension that will have most CryptoQuail feature
 ***
 
 
-## Dogescript
-CryptoQuail is also available in Dogescript. Here is how to add it in your HTML files.
-
-1. Go to https://dogescript.io/live/
-2. Enter the .djs file's code in the text box.
-3. Add the JavaScript to your website.
 ## Useful links
 
 > Generate large prime numbers: https://asecuritysite.com/encryption/random3?val=1280
