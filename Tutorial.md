@@ -2,20 +2,16 @@
 CryptoQuail has tons of confusing features, but here is a crash course guide to the Python CryptoQuail package.
 
 ## Encryption and decryption
-CryptoQuail has 3 types of encrypters in its module.
+CryptoQuail has ~3~ 2 types of encrypters in its module.
 
 Try encrypting strings multiple times with different keys for better security.
 
 ```py
-from cryptoquail import encryption as stream, block_cipher as block, rsa
+from cryptoquail import encryption as stream, rsa
 
 # Stream Cipher #
 a = stream.encrypt_string("message you want to encrypt", "secret key") # Key must be shared
 b = stream.decrypt_string(a, "secret key")
-
-# Block Cipher #
-c = block.encrypt("message", "key") # Key must be shared
-d = block.decrypt(c, "key")
 
 # RSA #
 e = rsa.generate_d(p, q, e) 
